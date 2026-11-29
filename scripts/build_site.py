@@ -20,7 +20,7 @@ from email.utils import format_datetime
 from pathlib import Path
 
 import markdown
-from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
+from jinja2 import Environment, FileSystemLoader, select_autoescape, StrictUndefined
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "_site"
@@ -58,26 +58,37 @@ SITE = {
 
 # projects, shown on the home page (first two) and the projects page.
 PROJECTS = [
-    {"name": "Heist! Cops & Robbers", "image": "images/projects/heist-game.jpg", "year": "2026",
-     "desc": "A team board game of deception set in a 1940s noir town: robbers secretly plan a job while "
-             "the cops chase, search and must agree unanimously on their accusation.",
-     "url": "https://julzhk.github.io/HeistGame/", "tags": ["Board game", "Game", "Fun"]},
+    {"name": "Tosi", "image": "images/projects/tosi.png", "year": "2026",
+     "desc": "A mobile/web app that makes digital assets admissible in the Mexican legal system.",
+     "url": "http://www.tosi.digital", "tags": ["Python", "Mobile", "App"]},
+
     {"name": "Screen Dream", "image": "images/projects/screendream.jpg", "year": "2026",
      "desc": "Music, rendered as worlds - an audio-reactive visualizer for macOS",
-     "url": "https://github.com/julzhk/screendream#screendream", "tags": ["App", "Rust","Fun"]},
+     "url": "https://github.com/julzhk/screendream#screendream", "tags": ["App", "Rust", "Fun"]},
+
     {"name": "Code Health Analysis", "image": "images/projects/git-analysis.jpg", "year": "2024",
      "desc": "A Claude Code skill: deep dive into git history for hotspots (complex code that regularly changes), "
              "churn and tight coupling - indicating what to refactor first in an interactive HTML report.",
      "url": "https://github.com/julzhk/git-analysis#git-analysis", "tags": ["Claude skill", "Git", "Python"]},
+
     {"name": "Dino maze escape", "image": "images/projects/dino-maze.jpg", "year": "2024",
      "desc": "3D maze escape. Watch out for T. Rexes and Pterosaurs - they all want to eat you!",
-     "url": "https://dino-seth.itch.io/dino-maze", "tags": ["Godot", "Game","Fun"]},
-    {"name": "Tosi", "image": "images/projects/tosi.png", "year": "2026",
-     "desc": "A mobile/web app that makes digital assets acceptable in the Mexican legal system.",
-     "url": "http://www.tosi.digital", "tags": ["Python", "Mobile","App"]},
+     "url": "https://dino-seth.itch.io/dino-maze", "tags": ["Godot", "Game", "Fun"]},
+
+    {"name": "Heist! Cops & Robbers", "image": "images/projects/heist-game.jpg", "year": "2026",
+     "desc": "A team board game of deception set in a 1940s noir town: robbers secretly plan a job while "
+             "the cops chase, search and must agree unanimously on their accusation.",
+     "url": "https://julzhk.github.io/HeistGame/", "tags": ["Board game", "Game", "Fun"]},
+
+    {"name": "FundFlow Spike", "image": "images/projects/fundsflow-poster.png", "year": "2026",
+     "desc": "Data intensive Domain Driven Design Spike",
+     "url": "https://github.com/julzhk/DDD_investigate/tree/master#ddd--django--data-platform-spike",
+     "tags": ["Python", "Kafka", "Domain-driven design"], },
+
     {"name": "TIL", "image": "images/projects/til.jpg", "year": "2025",
      "desc": "This site: a Markdown notebook turned into a static site by Python.",
      "url": SITE["repo_url"], "tags": ["Python", "Markdown"]},
+
 ]
 
 # (key, label, href) for the tab bar; a page's key marks its tab as active.
