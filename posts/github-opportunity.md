@@ -27,15 +27,19 @@ I just can't imagine a scam like this not being detected by a company in a very 
 
 [North Korean 'laptop farm' raided...](https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396)
 
-> "They'll say: 'Hey. I am working out of this Asian country. 
-'I got a job in Canada and I need someone to set my laptop up for me and help me get remote access.
-I'll let you keep 30 per cent of my earnings, yes or no?'
-And you would be shocked how often this works."`
+> "They'll say: 'Hey. I am working out of this Asian country.
+> 
+> 'I got a job in Canada and I need someone to set my laptop up for me and help me get remote access.
+> 
+> I'll let you keep 30 per cent of my earnings, yes or no?'
+> 
+> And you would be shocked how often this works."`
 
 
-What to make of the observation that Canadian corporations are legitimately allowed to offshore their entire IT departments to Asian countries - but workers aren't allowed to emulate them? 
-Obviously I'm not condoning fraud but yeah, I'm not convinced these 'lowest-bidder outsourcers' are following good infosec practices... ha, would not be surprised if they're actually passing the 
-work onto North Korea too...
+And what to do about Canadian corporations that offshore entire IT departments to Asian countries? 
+
+I'd be shocked if these 'lowest-bidder outsourcers' are following any infosec 
+practices at all - subcontracting work onto North Korea? Why not?, it's cheaper. And I can't really picture any way they'd realistically get caught.
 
 ---
 
