@@ -15,7 +15,7 @@ And update (so I don't forget it) this too is a charming and simple flying game 
 `dai.studio` actually does!
 
 Turns out [dai.studio](https://about.dai.studio/blog/how-dai-started) is a communication tool between humans and LLMs. The clarity and layout of the tool is appealing : what's happening at a glance. 
-eg : https://dai.studio/blog/generating-an-auth-app-with-dai-studio
+eg : [https://dai.studio/blog/generating-an-auth-app-with-dai-studio](https://dai.studio/blog/generating-an-auth-app-with-dai-studio)
 
 Interesting it provides the LLM XML - which is of course a nicely structured text file, but isn't very human-friendly. Maybe this tool tips towards being more convenient to our machines than us. 
 XML is notoriously verbose too, which might make it a slightly more expensive format for LLMs.

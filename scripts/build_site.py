@@ -47,12 +47,12 @@ SITE = {
         "Guaranteed human thunks.",
         "AI's are great, but these words are all mine.",
         "This page weighs less than a cookie banner.",
-        "Written by a human. So typos are a feature.",
-        "Best viewed with curiosity and a hot drink.",
-        "How hard could it be?",
+        "Written by a human. Typos are thus a feature.",
+        "Best viewed with curiosity and a beverage of your choice.",
+        "'How hard could it be?'",
         "Contains no trackers, cookies, or newsletter pop-ups.",
         "Works on my machine.",
-        "That's a good problem to have.",
+        "'That's a good problem to have.'",
     ],
 }
 
@@ -71,6 +71,11 @@ PROJECTS = [
              "churn and tight coupling - indicating what to refactor first in an interactive HTML report.",
      "url": "https://github.com/julzhk/git-analysis#git-analysis", "tags": ["Claude skill", "Git", "Python"]},
 
+    {"name": "FundFlow Spike", "image": "images/projects/fundsflow-poster.png", "year": "2026",
+     "desc": "Data intensive Domain Driven Design Spike",
+     "url": "https://github.com/julzhk/DDD_investigate/tree/master#ddd--django--data-platform-spike",
+     "tags": ["Python", "Kafka", "Domain-driven design"], },
+
     {"name": "Dino maze escape", "image": "images/projects/dino-maze.jpg", "year": "2024",
      "desc": "3D maze escape. Watch out for T. Rexes and Pterosaurs - they all want to eat you!",
      "url": "https://dino-seth.itch.io/dino-maze", "tags": ["Godot", "Game", "Fun"]},
@@ -79,11 +84,6 @@ PROJECTS = [
      "desc": "A team board game of deception set in a 1940s noir town: robbers secretly plan a job while "
              "the cops chase, search and must agree unanimously on their accusation.",
      "url": "https://julzhk.github.io/HeistGame/", "tags": ["Board game", "Game", "Fun"]},
-
-    {"name": "FundFlow Spike", "image": "images/projects/fundsflow-poster.png", "year": "2026",
-     "desc": "Data intensive Domain Driven Design Spike",
-     "url": "https://github.com/julzhk/DDD_investigate/tree/master#ddd--django--data-platform-spike",
-     "tags": ["Python", "Kafka", "Domain-driven design"], },
 
     {"name": "TIL", "image": "images/projects/til.jpg", "year": "2025",
      "desc": "This site: a Markdown notebook turned into a static site by Python.",
